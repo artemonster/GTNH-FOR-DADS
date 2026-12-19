@@ -1,6 +1,6 @@
 # GT New Horizons for busy parents
 
-Is solving complicated grindy recipe chains while everyone in your family is asleep also your idea of ralaxation? Well, mine is. Here are the vibecoded utilities I use to play GTNH on Steam Deck.
+Is solving complicated grindy recipe chains while everyone in your family is asleep also your idea of relaxation? Well, mine is. Here are the vibecoded utilities I use to play GTNH on Steam Deck.
 
 I especially recommend the Deck if you have a newborn at home. You can suspend the game at a moment’s notice and pick up where you left off without sitting through another GTNH loading screen.
 
