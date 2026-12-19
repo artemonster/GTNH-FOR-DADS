@@ -1,0 +1,3 @@
+/data/recipes.sqlite3
+/data/.recipes-*
+__pycache__/
