@@ -1,6 +1,6 @@
-# GT New Horizons 2.9.3 for busy dads
+# GT New Horizons for busy parents
 
-Is your idea of relaxing solving complicated recipe chains while everyone in your family is asleep? Mine too. Here are the vibecoded utilities I use to play GTNH on Steam Deck.
+Is solving complicated grindy recipe chains while everyone in your family is asleep also your idea of ralaxation? Well, mine is. Here are the vibecoded utilities I use to play GTNH on Steam Deck.
 
 I especially recommend the Deck if you have a newborn at home. You can suspend the game at a moment’s notice and pick up where you left off without sitting through another GTNH loading screen.
 
@@ -19,12 +19,7 @@ I especially recommend the Deck if you have a newborn at home. You can suspend t
 - **Travel and chunks** — Enables cross-dimensional `/home` with a one-second warmup and cooldown for players. Join a team and select chunks to keep loaded on the ServerUtilities claimed-chunks map.
 - **World backups** — ServerUtilities backs up your world every three hours and keeps the last 24 backups.
 
-In Desktop Mode, close Minecraft and copy [apply-leisure-config.sh](apply-leisure-config.sh) into your instance’s `.minecraft` folder. The script needs Bash and Python 3. Double-click it to apply the preset, or open a terminal in that folder to preview the changes first.
-
-```sh
-bash apply-leisure-config.sh --dry-run  # Preview changes without writing files
-bash apply-leisure-config.sh            # Apply the preset
-```
+In Desktop Mode, close Minecraft and copy [apply-leisure-config.sh](apply-leisure-config.sh) into your instance’s `.minecraft` folder. Double-click it to apply the preset.
 
 The script checks all settings before writing and saves the original files in a timestamped folder under `leisure-config-backups/`.
 
@@ -53,7 +48,7 @@ For **stable, modern-Java GTNH instances in Prism Launcher**. In Desktop Mode, c
 
 ## Steam Deck bindings
 
-Create a custom layout for your GTNH launcher in Steam, then replace the generated template with [keybinds.vdf](keybinds.vdf) or use the bindings below to make your own.
+Create a custom layout for your GTNH launcher in Steam, then replace the generated template with [keybinds.vdf](keybinds.vdf) or use the bindings below to make your own. I also recommend using soft touch for a right track press with adjustable threshold
 
 ```
 MOVEMENT & MOUSE
