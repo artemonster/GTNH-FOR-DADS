@@ -106,7 +106,7 @@ SDL_ENABLE_SCREEN_KEYBOARD=0 SDL_ENABLE_STEAM_SCREEN_KEYBOARD=0
 
 ## Recipe and quest explorer
 
-I use this when I want to know whether a quest gives me something before I spend the evening crafting it. For example, **Simple Storage System** (quest #1635) rewards a Drawer Controller.
+If ChatGPT or Claude has access to this repository (I use Codex in cloud environment, accessible on mobile) and can run Python, point it to [AGENTS.md](AGENTS.md) and ask something like “How can I make Aluminium Ingots from oreberries at MV?” 
 
 Run these commands from the repository folder with Python 3.9+ (`python` on Windows). The first lookup unpacks the bundled GTNH 2.9.3 database automatically. You don’t need Minecraft or any extra packages.
 
@@ -122,7 +122,5 @@ For recipes, use `makes` to find ways to produce an item and `uses` to see what 
 python3 recipes.py makes "Aluminium Dust" --input "Aluminum Oreberry" --exact
 python3 recipes.py uses "Saltpeter Dust" --output Nitrogen --exact
 ```
-
-If ChatGPT or Claude has access to this repository and can run Python, point it to [AGENTS.md](AGENTS.md) and ask something like “How can I make Aluminium Ingots from oreberries at MV?”
 
 See the [full explorer guide](RECIPE_EXPLORER.md) for search filters, crop breeding, the Python API and instructions for rebuilding the database.
